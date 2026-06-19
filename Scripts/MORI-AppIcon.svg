@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#061812"/>
+      <stop offset="0.55" stop-color="#0D2F23"/>
+      <stop offset="1" stop-color="#1A4937"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="30%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#D2FFE8"/>
+      <stop offset="0.52" stop-color="#63E6AE"/>
+      <stop offset="1" stop-color="#78BDFB"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="38%" cy="30%" r="62%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="34" stdDeviation="38" flood-color="#000000" flood-opacity="0.36"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="332" fill="url(#orb)" filter="url(#shadow)"/>
+  <circle cx="512" cy="512" r="332" fill="url(#shine)"/>
+  <path d="M512 330C405 345 344 432 355 529C366 629 447 688 512 704C579 688 660 629 670 529C681 432 619 345 512 330Z" fill="#071712" fill-opacity="0.82"/>
+  <path d="M512 374C474 470 475 570 512 664" fill="none" stroke="#FFFFFF" stroke-opacity="0.74" stroke-width="22" stroke-linecap="round"/>
+  <path d="M511 491C465 467 432 435 410 396" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="16" stroke-linecap="round"/>
+  <path d="M508 553C554 526 592 490 617 447" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="16" stroke-linecap="round"/>
+</svg>
